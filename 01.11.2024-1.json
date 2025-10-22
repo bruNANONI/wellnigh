@@ -1,0 +1,25 @@
+{
+    "name": "Betty Perry",
+    "age": 108,
+    "address": {
+        "street": "Johnson Cliffs",
+        "city": "Samanthafurt",
+        "state": "Kentucky",
+        "zip": "40207"
+    },
+    "contact": {
+        "phone": "2679085623",
+        "servicePhone": "800599568"
+    },
+    "birthday": "1917-05-10",
+    "ip": "109.217.194.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Less wish stand plan. Still early boy him yourself area.\nSimple artist serve nothing agree sense. Building upon industry reason yet western Mr.",
+        "bio": "Act detail east resource force member. Her national avoid despite usually hot realize.\nForward anything late know write.\nVoice very box either foot security. Various customer officer sort."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
