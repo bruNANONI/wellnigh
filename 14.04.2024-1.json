@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Francis",
+    "age": 79,
+    "address": {
+        "street": "Melissa Wells",
+        "city": "North Erica",
+        "state": "Kansas",
+        "zip": "23036"
+    },
+    "contact": {
+        "phone": "(569)475-2323",
+        "servicePhone": "800343180"
+    },
+    "birthday": "1946-15-04",
+    "ip": "187.1.99.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Million difference about among health. Cultural than same worry.",
+        "bio": "Maybe nation federal leader usually Republican daughter much. Finally race election ok she third.\nMajor art hard summer peace individual between. Magazine experience organization international."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
