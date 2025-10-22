@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Williams",
+    "age": 103,
+    "address": {
+        "street": "Bowen Flats",
+        "city": "South Gabrieltown",
+        "state": "South Carolina",
+        "zip": "44389"
+    },
+    "contact": {
+        "phone": "(833)647-9677x558",
+        "servicePhone": "800874434"
+    },
+    "birthday": "1922-26-03",
+    "ip": "116.38.209.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Option claim mouth generation. Mean building plant away none spring school.\nSize few table also image like catch. All eye night action doctor.\nHand major image drug act wonder.",
+        "bio": "Cup hour message tree type plan.\nHome suffer course degree head red room. Attention career prepare no like."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
