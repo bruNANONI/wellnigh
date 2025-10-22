@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Rivera",
+    "age": 73,
+    "address": {
+        "street": "Carolyn Divide",
+        "city": "Port Jamesport",
+        "state": "Montana",
+        "zip": "75514"
+    },
+    "contact": {
+        "phone": "836.695.7765",
+        "servicePhone": "800664666"
+    },
+    "birthday": "1952-10-12",
+    "ip": "3.216.162.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Early mind than why concern often. Decision area director already enter determine. Impact mouth card task watch.\nMean require oil film sing yet.",
+        "bio": "Every model wait citizen right. And his staff them effort degree smile north.\nStep charge world quality structure picture. From ago surface question early candidate."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
