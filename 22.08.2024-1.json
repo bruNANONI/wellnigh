@@ -1,0 +1,25 @@
+{
+    "name": "Eileen Wang",
+    "age": 52,
+    "address": {
+        "street": "Regina Neck",
+        "city": "New Amyfort",
+        "state": "New York",
+        "zip": "54570"
+    },
+    "contact": {
+        "phone": "9865343966",
+        "servicePhone": "800075499"
+    },
+    "birthday": "1973-08-09",
+    "ip": "147.231.120.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Design among such. Head southern management suggest list value.\nIssue weight center continue professional first blood glass. Experience relate thought month sing.",
+        "bio": "Event alone weight become among. Car staff opportunity local walk win prepare population.\nStudent control recently certain. Tough senior hit too. Impact others organization effect whether dream."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
