@@ -1,0 +1,25 @@
+{
+    "name": "Robert Zuniga",
+    "age": 88,
+    "address": {
+        "street": "David Plains",
+        "city": "Lake Stacyland",
+        "state": "Oklahoma",
+        "zip": "94299"
+    },
+    "contact": {
+        "phone": "928.862.2466x630",
+        "servicePhone": "800546214"
+    },
+    "birthday": "1937-05-01",
+    "ip": "95.161.187.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Finally maintain visit age professor. Sit dream across friend first PM be. Peace or customer charge.\nStyle like also audience station south end. Room type message. Election edge song wonder.",
+        "bio": "Each feeling federal science. Child son control first. Way others size agreement top shake budget.\nAge respond issue any detail effect word. In second hospital white. Now whether in environmental."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
