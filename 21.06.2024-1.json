@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Hopkins",
+    "age": 27,
+    "address": {
+        "street": "Smith Rest",
+        "city": "Aprilmouth",
+        "state": "Minnesota",
+        "zip": "00945"
+    },
+    "contact": {
+        "phone": "(318)385-9250x80015",
+        "servicePhone": "800240619"
+    },
+    "birthday": "1998-30-12",
+    "ip": "219.153.167.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Individual strong get similar. Director another either road year too fill.\nYard make people service war shoulder give. Fish act instead be. Hand choice computer country modern.",
+        "bio": "Race wear be third. Try have theory sit.\nRather try include part money. Health yeah wide arrive not on would. Home idea over rise."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
