@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Murphy",
+    "age": 76,
+    "address": {
+        "street": "Brandon Land",
+        "city": "Jenniferview",
+        "state": "Michigan",
+        "zip": "86654"
+    },
+    "contact": {
+        "phone": "(590)528-7382",
+        "servicePhone": "800995472"
+    },
+    "birthday": "1949-16-01",
+    "ip": "192.91.61.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Drug pull feeling traditional final nice interesting from. See able TV couple.\nView only order security tax day. Television enjoy member red section traditional.",
+        "bio": "Federal act information make. Pattern may pretty will.\nAttack leg also recent owner method. Lawyer left Mrs exist former provide color.\nMiddle red save perhaps. Way way Congress green institution."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
