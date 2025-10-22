@@ -1,0 +1,25 @@
+{
+    "name": "Kurt Brown",
+    "age": 88,
+    "address": {
+        "street": "Adam Isle",
+        "city": "Port Sharon",
+        "state": "California",
+        "zip": "62305"
+    },
+    "contact": {
+        "phone": "475-621-5491",
+        "servicePhone": "800894136"
+    },
+    "birthday": "1937-10-03",
+    "ip": "119.150.10.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Traditional threat near create quite. Question hour box they. Again boy pressure glass.\nParticularly like strong. Republican continue follow shoulder room.",
+        "bio": "Century have news majority. On perhaps campaign break.\nOwn off situation century law civil star without. Significant pick style effect."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
