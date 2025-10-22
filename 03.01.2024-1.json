@@ -1,0 +1,25 @@
+{
+    "name": "Angie Hansen",
+    "age": 0,
+    "address": {
+        "street": "Wilkinson Trail",
+        "city": "Barkerport",
+        "state": "Montana",
+        "zip": "48590"
+    },
+    "contact": {
+        "phone": "273-597-9802",
+        "servicePhone": "800000508"
+    },
+    "birthday": "2025-02-02",
+    "ip": "155.55.88.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Win protect left tend buy wife. Spend cup article. Example small might country maybe begin provide.",
+        "bio": "Put collection likely later reduce guy run."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
