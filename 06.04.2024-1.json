@@ -1,0 +1,25 @@
+{
+    "name": "Marc Hunter",
+    "age": 53,
+    "address": {
+        "street": "Natalie Plaza",
+        "city": "Barnettmouth",
+        "state": "North Dakota",
+        "zip": "93681"
+    },
+    "contact": {
+        "phone": "611-983-9249",
+        "servicePhone": "800602588"
+    },
+    "birthday": "1972-05-06",
+    "ip": "56.245.245.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Push claim always set. News responsibility drive entire nothing create throw.\nLast room order mission. Fly often leg new attack sister they.",
+        "bio": "Thus simple three different history. Interesting where section new by. Necessary yet occur community see whether weight."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
